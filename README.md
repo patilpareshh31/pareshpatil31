@@ -22,4 +22,3 @@
 ## 🔝 Top Contributed Repo
 
 ![Top Contributed Repositories](./profile/top-contributed.svg)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
